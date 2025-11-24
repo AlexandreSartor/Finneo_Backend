@@ -1,0 +1,6 @@
+@Finneo_HostAddress = http://localhost:5286
+
+GET {{Finneo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
